@@ -2,9 +2,9 @@
 
 > Jonas Schmedtmann'ning Udemy'dagi **The Complete JavaScript Course** kursini boshidan oxirigacha o'tyapman — ish bilan birga, har kuni ~4–5 soat.
 >
-> 📅 **12-dekabr, 2026 → 21-fevral, 2027** · 36 bosqich, har biri 2 kun (30 ta o'qish + 5 ta takrorlash + 1 ta yakuniy bosqich)
+> 📅 **14-dekabr, 2026 → 23-fevral, 2027** · 36 bosqich, har biri 2 kun (30 ta o'qish + 5 ta takrorlash + 1 ta yakuniy bosqich)
 >
-> 🔄 Challenge 12-dekabrdan qayta boshlandi: avvalgi reja (kuniga 8 soat, 36 kun) ish bilan birga real emas edi.
+> 🔄 Challenge 14-dekabrdan (dushanba) qayta boshlandi: avvalgi reja (kuniga 8 soat, 36 kun) ish bilan birga real emas edi. `day-01/` dagi kod 9-dekabrdagi birinchi urinishdan qolgan.
 
 ![Jarayon](https://img.shields.io/badge/jarayon-0%2F36_bosqich-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
 
@@ -26,42 +26,42 @@ projects/           guess-my-number, pig-game, bankist, mapty, forkify
 
 | Bosqich | Sana | Mavzu | Holat |
 | :-: | :-: | --- | :-: |
-| 01 | 12–13-dek | Kirish, o'zgaruvchilar, operatorlar | ⬜ |
-| 02 | 14–15-dek | Shartlar, turlar va mantiq | ⬜ |
-| 03 | 16–17-dek | Funksiyalar va massivlar | ⬜ |
-| 04 | 18–19-dek | Obyektlar va sikllar | ⬜ |
-| 05 | 20–21-dek | 🔁 Takrorlash: JS asoslari | ⬜ |
-| 06 | 22–23-dek | Dasturchi ko'nikmalari va debugging | ⬜ |
-| 07 | 24–25-dek | HTML/CSS, DOM va Guess My Number | ⬜ |
-| 08 | 26–27-dek | Modal oyna va Pig Game | ⬜ |
-| 09 | 28–29-dek | Parda ortida: engine, scope, call stack | ⬜ |
-| 10 | 30–31-dek | Hoisting, `this` va xotira | ⬜ |
-| 11 | 1–2-yan | Destructuring, spread/rest, `??` | ⬜ |
-| 12 | 3–4-yan | 🔁 Takrorlash: DOM va JS ichki ishlashi | ⬜ |
-| 13 | 5–6-yan | for-of, `?.`, Set va Map | ⬜ |
-| 14 | 7–8-yan | Satrlar va yuqori tartibli funksiyalar | ⬜ |
-| 15 | 9–10-yan | call/apply/bind va closure'lar | ⬜ |
-| 16 | 11–12-yan | Bankist: map, filter, reduce | ⬜ |
-| 17 | 13–14-yan | Bankist: find, login, o'tkazmalar, sort | ⬜ |
-| 18 | 15–16-yan | Massiv mashqlari va sonlar | ⬜ |
-| 19 | 17–18-yan | 🔁 Takrorlash: funksiyalar va massivlar | ⬜ |
-| 20 | 19–20-yan | Sanalar, Intl va taymerlar | ⬜ |
-| 21 | 21–22-yan | Ilg'or DOM: hodisalar va delegation | ⬜ |
-| 22 | 23–24-yan | Intersection Observer, lazy loading, slayder | ⬜ |
-| 23 | 25–26-yan | OOP: prototiplar va klasslar | ⬜ |
-| 24 | 27–28-yan | OOP: meros va inkapsulyatsiya | ⬜ |
-| 25 | 29–30-yan | Mapty: loyihani rejalash va klasslar | ⬜ |
-| 26 | 31-yan – 1-fev | 🔁 Takrorlash: ilg'or DOM va OOP | ⬜ |
-| 27 | 2–3-fev | Mapty yakuni va AJAX'ga kirish | ⬜ |
-| 28 | 4–5-fev | Promise, fetch va event loop | ⬜ |
-| 29 | 6–7-fev | async/await va parallel promise'lar | ⬜ |
-| 30 | 8–9-fev | Modullar, NPM, Parcel, Babel | ⬜ |
-| 31 | 10–11-fev | Toza kod, funksional JS, Forkify boshlanishi | ⬜ |
-| 32 | 12–13-fev | Forkify: MVC va qidiruv | ⬜ |
-| 33 | 14–15-fev | 🔁 Takrorlash: async JS va MVC | ⬜ |
-| 34 | 16–17-fev | Forkify: sahifalash, porsiyalar, xatcho'plar | ⬜ |
-| 35 | 18–19-fev | Forkify yakuni, Git va deploy | ⬜ |
-| 36 | 20–21-fev | 🏁 Yakuniy takrorlash va portfolio | ⬜ |
+| 01 | 14–15-dek | Kirish, o'zgaruvchilar, operatorlar | ⬜ |
+| 02 | 16–17-dek | Shartlar, turlar va mantiq | ⬜ |
+| 03 | 18–19-dek | Funksiyalar va massivlar | ⬜ |
+| 04 | 20–21-dek | Obyektlar va sikllar | ⬜ |
+| 05 | 22–23-dek | 🔁 Takrorlash: JS asoslari | ⬜ |
+| 06 | 24–25-dek | Dasturchi ko'nikmalari va debugging | ⬜ |
+| 07 | 26–27-dek | HTML/CSS, DOM va Guess My Number | ⬜ |
+| 08 | 28–29-dek | Modal oyna va Pig Game | ⬜ |
+| 09 | 30–31-dek | Parda ortida: engine, scope, call stack | ⬜ |
+| 10 | 1–2-yan | Hoisting, `this` va xotira | ⬜ |
+| 11 | 3–4-yan | Destructuring, spread/rest, `??` | ⬜ |
+| 12 | 5–6-yan | 🔁 Takrorlash: DOM va JS ichki ishlashi | ⬜ |
+| 13 | 7–8-yan | for-of, `?.`, Set va Map | ⬜ |
+| 14 | 9–10-yan | Satrlar va yuqori tartibli funksiyalar | ⬜ |
+| 15 | 11–12-yan | call/apply/bind va closure'lar | ⬜ |
+| 16 | 13–14-yan | Bankist: map, filter, reduce | ⬜ |
+| 17 | 15–16-yan | Bankist: find, login, o'tkazmalar, sort | ⬜ |
+| 18 | 17–18-yan | Massiv mashqlari va sonlar | ⬜ |
+| 19 | 19–20-yan | 🔁 Takrorlash: funksiyalar va massivlar | ⬜ |
+| 20 | 21–22-yan | Sanalar, Intl va taymerlar | ⬜ |
+| 21 | 23–24-yan | Ilg'or DOM: hodisalar va delegation | ⬜ |
+| 22 | 25–26-yan | Intersection Observer, lazy loading, slayder | ⬜ |
+| 23 | 27–28-yan | OOP: prototiplar va klasslar | ⬜ |
+| 24 | 29–30-yan | OOP: meros va inkapsulyatsiya | ⬜ |
+| 25 | 31-yan – 1-fev | Mapty: loyihani rejalash va klasslar | ⬜ |
+| 26 | 2–3-fev | 🔁 Takrorlash: ilg'or DOM va OOP | ⬜ |
+| 27 | 4–5-fev | Mapty yakuni va AJAX'ga kirish | ⬜ |
+| 28 | 6–7-fev | Promise, fetch va event loop | ⬜ |
+| 29 | 8–9-fev | async/await va parallel promise'lar | ⬜ |
+| 30 | 10–11-fev | Modullar, NPM, Parcel, Babel | ⬜ |
+| 31 | 12–13-fev | Toza kod, funksional JS, Forkify boshlanishi | ⬜ |
+| 32 | 14–15-fev | Forkify: MVC va qidiruv | ⬜ |
+| 33 | 16–17-fev | 🔁 Takrorlash: async JS va MVC | ⬜ |
+| 34 | 18–19-fev | Forkify: sahifalash, porsiyalar, xatcho'plar | ⬜ |
+| 35 | 20–21-fev | Forkify yakuni, Git va deploy | ⬜ |
+| 36 | 22–23-fev | 🏁 Yakuniy takrorlash va portfolio | ⬜ |
 
 ⬜ rejada · ✅ bajarildi
 
