@@ -3,8 +3,6 @@
 > Jonas Schmedtmann'ning Udemy'dagi **The Complete JavaScript Course** kursini boshidan oxirigacha o'tyapman — ish bilan birga, har kuni ~4–5 soat.
 >
 > 📅 **14-dekabr, 2026 → 23-fevral, 2027** · 36 bosqich, har biri 2 kun (30 ta o'qish + 5 ta takrorlash + 1 ta yakuniy bosqich)
->
-> 🔄 Challenge 14-dekabrdan (dushanba) qayta boshlandi: avvalgi reja (kuniga 8 soat, 36 kun) ish bilan birga real emas edi. `day-01/` dagi kod 9-dekabrdagi birinchi urinishdan qolgan.
 
 ![Jarayon](https://img.shields.io/badge/jarayon-0%2F36_bosqich-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
 
