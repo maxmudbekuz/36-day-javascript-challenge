@@ -141,3 +141,46 @@ console.log('6 tushdi!');
 ```
 
 ⚠️ **Tuzoq:** Sikl ichida shartdagi qiymatni yangilashni unutsam, cheksiz sikl.
+
+## 🏆 CHALLENGE yechimlari
+
+### CHALLENGE #3: BMI (obyekt va metod bilan)
+
+```js
+const calcBMI = function () {
+  this.bmi = this.mass / this.height ** 2;
+  return this.bmi;
+};
+const mark = { fullName: 'Mark Miller', mass: 78, height: 1.69, calcBMI };
+const john = { fullName: 'John Smith', mass: 92, height: 1.95, calcBMI };
+
+mark.calcBMI();
+john.calcBMI();
+const [high, low] = mark.bmi > john.bmi ? [mark, john] : [john, mark];
+console.log(
+  `${high.fullName} (${high.bmi.toFixed(1)}) > ${low.fullName} (${low.bmi.toFixed(1)})`,
+); // Mark Miller (27.3) > John Smith (24.2)
+```
+
+### CHALLENGE #4: choy puli (sikl bilan)
+
+```js
+const calcTip = bill => (bill >= 50 && bill <= 300 ? bill * 0.15 : bill * 0.2);
+const bills = [22, 295, 176, 440, 37, 105, 10, 1100, 86, 52];
+const tips = [];
+const totals = [];
+
+for (let i = 0; i < bills.length; i++) {
+  const tip = calcTip(bills[i]);
+  tips.push(tip);
+  totals.push(bills[i] + tip);
+}
+
+const calcAverage = function (arr) {
+  let sum = 0;
+  for (let i = 0; i < arr.length; i++) sum += arr[i];
+  return sum / arr.length;
+};
+console.log(tips.length, totals.length); // 10 10
+console.log(calcAverage(totals).toFixed(2)); // 275.19
+```

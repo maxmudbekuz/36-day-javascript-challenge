@@ -9,7 +9,6 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // Destructuring bilan oling: title, author, keywords ning dastlabki ikkitasi.
 // programmingLanguage bo'lmasa, default 'unknown'.
@@ -20,7 +19,6 @@ const book = {
 };
 
 // Kodim:
-
 
 // ===== 3-mashq =====
 // sum(...numbers): istalgancha son qabul qilsin.

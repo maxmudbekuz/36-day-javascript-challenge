@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>day-08 · Pig Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="player player--0 player--active">
+        <h2 id="name--0">1-o'yinchi</h2>
+        <p class="score" id="score--0">0</p>
+        <p>Joriy: <span id="current--0">0</span></p>
+      </section>
+
+      <section class="player player--1">
+        <h2 id="name--1">2-o'yinchi</h2>
+        <p class="score" id="score--1">0</p>
+        <p>Joriy: <span id="current--1">0</span></p>
+      </section>
+
+      <div class="controls">
+        <div class="dice hidden"></div>
+        <button class="btn--roll">🎲 Tashlash</button>
+        <button class="btn--hold">📥 Saqlash</button>
+        <button class="btn--new">🔄 Yangi o'yin</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

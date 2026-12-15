@@ -8,10 +8,8 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // Pig Game flowchart'ini chizing va zar tashlash qismini kodlang (Rolling the Dice gacha).
 // O'yinchi almashishi, Hold va New game — 88–90-darslardan keyin.
 
 // Kodim:
-

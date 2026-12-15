@@ -9,15 +9,12 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // this ni 4 holatda sinang: metod, oddiy funksiya, arrow, addEventListener (brauzerda).
 
 // Kodim:
 
-
 // ===== 3-mashq =====
 // Metodni bir obyektdan boshqasiga ko'chiring va this qanday o'zgarganini ko'rsating.
 
 // Kodim:
-

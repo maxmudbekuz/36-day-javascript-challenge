@@ -8,15 +8,12 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // Guess My Number ni projects/guess-my-number/ da videoga qaramasdan qayta yozing. "Again!" hammasini tiklasin.
 
 // Kodim:
 
-
 // ===== 3-mashq =====
 // Qo'shimcha: urinishlar tarixini ko'rsating, masalan 'Urinishlar: 5, 12, 8'.
 
 // Kodim:
-

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>day-08 · Modal oyna</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Modal oyna</h1>
+    <button class="show-modal">1-tugma</button>
+    <button class="show-modal">2-tugma</button>
+    <button class="show-modal">3-tugma</button>
+    <p><a href="pig-game/index.html">🎲 Pig Game →</a></p>
+
+    <div class="modal hidden" role="dialog" aria-modal="true" aria-label="Modal oyna">
+      <button class="close-modal" aria-label="Yopish">&times;</button>
+      <h2>Salom! 👋</h2>
+      <p>X, qora fon yoki Esc bilan yopiladi.</p>
+    </div>
+    <div class="overlay hidden"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

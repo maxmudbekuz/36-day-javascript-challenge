@@ -173,3 +173,10 @@ displayMessage('Son kiritilmadi!');
 ```
 
 ⚠️ **Tuzoq:** Avval kod ishlasin, refactoring keyin.
+
+## 🎮 Loyiha: Guess My Number
+
+To'liq kod shu papkada: `index.html`, `style.css`, `script.js`. O'ynash uchun `index.html` ni brauzerda oching.
+
+- Holat: `secretNumber`, `score`, `highscore`
+- **CHALLENGE #1:** `.again` tugmasi hammasini tiklaydi, rekord qoladi

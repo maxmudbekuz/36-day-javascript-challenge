@@ -9,10 +9,8 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // Ataylab xatoli findMax yozing: max = 0 dan boshlansin. [-5, -2, -9] bilan sinab, breakpoint orqali xatoni toping.
 // To'g'ri javob: -2
 
 // Kodim:
-

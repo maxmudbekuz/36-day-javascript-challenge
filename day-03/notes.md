@@ -140,3 +140,38 @@ console.log(a.includes('Ali')); // true
 ```
 
 ⚠️ **Tuzoq:** `includes` `===` bilan solishtiradi: `[23].includes('23')` → `false`.
+
+## 🏆 CHALLENGE yechimlari
+
+### CHALLENGE #1: jamoalar o'rtachasi (funksiya bilan)
+
+Bu safar g'olib raqibidan kamida 2 barobar ko'p ball olishi kerak.
+
+```js
+const calcAverage = (a, b, c) => (a + b + c) / 3;
+
+const checkWinner = function (avgDolphins, avgKoalas) {
+  if (avgDolphins >= 2 * avgKoalas) {
+    return `Dolphins yutdi (${avgDolphins} : ${avgKoalas})`;
+  }
+  if (avgKoalas >= 2 * avgDolphins) {
+    return `Koalas yutdi (${avgKoalas} : ${avgDolphins})`;
+  }
+  return "G'olib yo'q";
+};
+
+console.log(checkWinner(calcAverage(44, 23, 71), calcAverage(65, 54, 49))); // G'olib yo'q
+console.log(checkWinner(calcAverage(85, 54, 41), calcAverage(23, 34, 27))); // Dolphins yutdi (60 : 28)
+```
+
+### CHALLENGE #2: choy puli (massiv bilan)
+
+```js
+const calcTip = bill => (bill >= 50 && bill <= 300 ? bill * 0.15 : bill * 0.2);
+
+const bills = [125, 555, 44];
+const tips = [calcTip(bills[0]), calcTip(bills[1]), calcTip(bills[2])];
+const totals = [bills[0] + tips[0], bills[1] + tips[1], bills[2] + tips[2]];
+console.log(tips); // [ 18.75, 111, 8.8 ]
+console.log(totals); // [ 143.75, 666, 52.8 ]
+```

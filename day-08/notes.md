@@ -169,3 +169,8 @@ console.log(scores, playing); // [ 0, 0 ] true
 ```
 
 ⚠️ **Tuzoq:** O'zgaruvchilarni `init` ichida `let` bilan e'lon qilsam, ular faqat shu funksiyada qoladi.
+
+## 🎮 Loyihalar
+
+- **Modal oyna:** `index.html`, `style.css`, `script.js`
+- **Pig Game:** `pig-game/` papkasi. Zar rasmi o'rniga `⚀`–`⚅` belgilari ishlatilgan

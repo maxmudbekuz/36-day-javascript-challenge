@@ -8,13 +8,11 @@
 
 // Kodim:
 
-
 // ===== 2-mashq =====
 // calcAverage(scores) — for sikli bilan o'rtacha.
 // Tekshirish: [85, 92, 78] → 85
 
 // Kodim:
-
 
 // ===== 3-mashq =====
 // getGrade(avg) — 90+ → 'A', 75+ → 'B', 60+ → 'C', aks holda 'F'.
@@ -22,9 +20,7 @@
 
 // Kodim:
 
-
 // ===== 4-mashq =====
 // Har bir talabaga average va grade qo'shing, eng yaxshi talabani template literal bilan chiqaring.
 
 // Kodim:
-

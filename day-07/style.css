@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* kenglikka padding va border ham kiradi */
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+  color: #f4f4f4;
+  background-color: #20303c;
+  transition: background-color 0.3s;
+}
+
+.card {
+  width: 320px;
+  padding: 32px;
+  border: 1px solid #ffffff33;
+  border-radius: 16px;
+  text-align: center;
+  background-color: #00000040;
+}
+
+.card > * + * {
+  margin-top: 16px;
+}
+
+.number {
+  width: 96px;
+  margin-inline: auto;
+  padding: 16px 0;
+  border-radius: 12px;
+  font-size: 48px;
+  font-weight: 700;
+  color: #20303c;
+  background-color: #f4f4f4;
+}
+
+.guess {
+  width: 120px;
+  padding: 12px;
+  border: 2px solid #f4f4f4;
+  border-radius: 8px;
+  font-size: 24px;
+  text-align: center;
+  color: inherit;
+  background: none;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}

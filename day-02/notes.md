@@ -177,3 +177,53 @@ console.log(greet('Ali')); // Salom, Ali
 ```
 
 ⚠️ **Tuzoq:** Yangi imkoniyat eski brauzerda ishlamasligi mumkin. Unda Babel va polyfill kerak bo'ladi.
+
+## 🏆 CHALLENGE yechimlari
+
+### CHALLENGE #2: BMI natijasini matn bilan chiqarish
+
+```js
+const massMark = 78;
+const heightMark = 1.69;
+const massJohn = 92;
+const heightJohn = 1.95;
+
+const BMIMark = massMark / (heightMark * heightMark);
+const BMIJohn = massJohn / (heightJohn * heightJohn);
+
+if (BMIMark > BMIJohn) {
+  console.log(`Mark's BMI ${BMIMark} is higher than John's ${BMIJohn}`);
+} else {
+  console.log(`John's BMI ${BMIJohn} is higher than Mark's ${BMIMark}!`);
+}
+```
+
+### CHALLENGE #3: ikki jamoaning o'rtacha bali
+
+G'olib — o'rtachasi katta va kamida 100 ball olgan jamoa.
+
+```js
+const avgDolphins = (97 + 112 + 101) / 3;
+const avgKoalas = (109 + 95 + 123) / 3;
+console.log(avgDolphins.toFixed(1), avgKoalas.toFixed(1)); // 103.3 109.0
+
+if (avgDolphins > avgKoalas && avgDolphins >= 100) {
+  console.log('Dolphins yutdi 🏆');
+} else if (avgKoalas > avgDolphins && avgKoalas >= 100) {
+  console.log('Koalas yutdi 🏆'); // shu chiqadi
+} else if (avgDolphins === avgKoalas && avgDolphins >= 100) {
+  console.log('Durang');
+} else {
+  console.log("G'olib yo'q");
+}
+```
+
+### CHALLENGE #4: choy puli (ternary bilan)
+
+Hisob 50–300 oralig'ida bo'lsa 15%, aks holda 20%.
+
+```js
+const bill = 430;
+const tip = bill >= 50 && bill <= 300 ? bill * 0.15 : bill * 0.2;
+console.log(`Hisob ${bill}, choy puli ${tip}, jami ${bill + tip}`); // 430, 86, 516
+```

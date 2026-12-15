@@ -71,3 +71,7 @@ Metodni chaqirgan obyekt.
 `break` siklni to'xtatadi, `continue` faqat joriy qadamni o'tkazadi.
 
 </details>
+
+## 🛠 Mini-loyiha
+
+"Baholar hisoblagichi" yechimi: `script.js`. Avval `mashq.js` da o'zim yozaman.

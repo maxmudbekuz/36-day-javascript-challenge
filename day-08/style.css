@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 48px 24px;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  background-color: #eef2f5;
+}
+
+button {
+  margin: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #1f6f78;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 10; /* overlay'dan yuqorida */
+  width: min(420px, 90%);
+  padding: 32px;
+  border-radius: 12px;
+  box-sizing: border-box;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+}
+
+.close-modal {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 24px;
+  color: #333;
+  background: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  background-color: #000000a0;
+}
+
+/* JS faqat shu klassni qo'shadi yoki olib tashlaydi */
+.hidden {
+  display: none;
+}
