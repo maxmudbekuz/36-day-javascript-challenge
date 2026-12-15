@@ -2,26 +2,75 @@
 
 **Darslar:** 8-bo'lim, *Hoisting and TDZ in Practice* dan *The this Keyword in Practice* gacha
 
-## 🧠 Asosiy g'oyalar
+## 🧠 Konspekt
 
-### Hoisting amalda
-- `const` yoki `let` ga saqlangan funksiyani (expression, arrow) e'londan oldin chaqirib bo'lmaydi.
-- `var` ga saqlangani esa `undefined` bo'ladi, chaqirilsa `TypeError` chiqadi.
-- O'zgaruvchilarni scope boshida e'lon qilaman, funksiyani e'londan keyin chaqiraman.
+### Hoisting and TDZ in Practice
 
-### `this`
-- `this` qiymati funksiya **qanday chaqirilganiga** bog'liq.
+❓ **Savol:** Arrow funksiyani e'londan oldin chaqirsam-chi?
 
-| Chaqirish | `this` |
-| --- | --- |
-| Metod: `obj.method()` | metodni chaqirgan obyekt |
-| Oddiy funksiya (strict mode) | `undefined` |
-| Arrow funksiya | tashqi funksiyaning `this` i |
-| Event listener (oddiy funksiya) | listener ulangan element |
+💡 **Qoida:** Qaysi so'z bilan e'lon qilinganiga qarayman. `const`/`let` — ReferenceError. `var` — qiymat `undefined`, chaqirilsa TypeError.
 
-- Metod boshqa obyektga ko'chirilsa, `this` yangi obyektni bildiradi.
+💻 **Misol:**
+
+```js
+try {
+  addArrow(2, 3);
+} catch (err) {
+  console.log(err.name); // TypeError — addArrow hali undefined
+}
+var addArrow = (a, b) => a + b;
+console.log(addArrow(2, 3)); // 5
+```
+
+⚠️ **Tuzoq:** `if (!numProducts) deleteCart()` — `var numProducts` pastda bo'lsa, `undefined` falsy bo'lib, savat o'chib ketadi.
+
+---
+
+### The this Keyword
+
+❓ **Savol:** `this` nimaga teng?
+
+💡 **Qoida:** Funksiya **qanday chaqirilganiga** bog'liq. Metodda — chaqirgan obyekt, oddiy funksiyada (strict) — `undefined`, arrow'da — tashqi `this`, listener'da (oddiy funksiya) — element.
+
+💻 **Misol:**
+
+```js
+'use strict';
+const f = function () {
+  return this;
+};
+console.log(f()); // undefined
+console.log({ f }.f() !== undefined); // true — metod sifatida chaqirildi
+```
+
+⚠️ **Tuzoq:** `this` funksiyaning o'zini ham, uning scope'ini ham bildirmaydi.
+
+---
+
+### The this Keyword in Practice
+
+❓ **Savol:** Metodni boshqa obyektga bersam, `this` o'zgaradimi?
+
+💡 **Qoida:** Ha, `this` nuqtadan oldingi obyekt bo'ladi.
+
+💻 **Misol:**
+
+```js
+const ali = {
+  year: 2000,
+  calcAge() {
+    return 2026 - this.year;
+  },
+};
+const vali = { year: 2010 };
+vali.calcAge = ali.calcAge; // metodni qarzga olish
+console.log(ali.calcAge(), vali.calcAge()); // 26 16
+```
+
+⚠️ **Tuzoq:** `const g = ali.calcAge; g()` — nuqta yo'q, strict mode'da `this` `undefined` va TypeError.
 
 ## ⏭ Qolgan darslar
+
 - [ ] Regular Functions vs. Arrow Functions
 - [ ] Memory Management: Primitives vs. Objects
 - [ ] Object References in Practice (Shallow vs. Deep Copies)
